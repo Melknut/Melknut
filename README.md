@@ -22,13 +22,12 @@ Interested in understanding how software works under the hood, from memory manag
 - Software development and system programming.
 - Linux, Unix systems and networking.
 - Backend development and APIs.
-- Cybersecurity and system administration.
-- DevOps, automation and cloud computing.
+- System administration.
 
 ## Tech Stack
 
 ```text
-Languages    : C, C++, Python, JavaScript, TypeScript
+Languages    : C, C++, Python, JavaScript
 Web          : React, Next.js, Node.js
 Database     : PostgreSQL
 Systems      : Linux, Bash, Unix
@@ -47,7 +46,6 @@ Tools        : Git, Docker, Make, GDB, Valgrind, Vim
 - System programming in C.
 - Networking and low-level protocols.
 - Backend architecture and real-time applications.
-- CI/CD and cloud infrastructure.
 - Cybersecurity fundamentals.
 
 ## Contact
